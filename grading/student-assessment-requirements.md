@@ -52,6 +52,10 @@ For grades above 3.0, complete both advanced assignments by the published Platon
 
 For students aiming only for 3.0, an advanced assignment is mandatory only if its corresponding original assignment was not submitted on time. Use separate repositories as described in the assignment instructions. For grades above 3.5, also complete the advanced version of the semester project, meet the public deployment requirement and pass its individual practical defence (Section 4).
 
+### Additional mandatory assignment for grades 4.0–5.0
+
+Complete the [Practical Assignment – Cross-Application REST API Integration](cross-application-rest-api-integration.md). This assignment is mandatory for final grades of 4.0, 4.5 or 5.0 and optional for grades 3.0 and 3.5. Each student develops and independently deploys an application in a new GitHub repository. The two applications must exchange data in both directions via backend-to-backend REST API calls. Both applications must be publicly accessible. Follow the submission deadline published in Platon. This is a separate assignment from the semester project.
+
 For grades above 3.5, an individual practical assessment is mandatory. An oral assessment may also be required. You may be asked to locate and explain code, demonstrate Git operations, modify REST endpoints or database queries, add a small feature, diagnose a problem or fix a bug. These tasks must be completed independently without AI.
 
 | Final laboratory grade | Assessment criteria |
@@ -112,7 +116,7 @@ The detailed practical requirements depend on the assigned topic. For example, t
 
 ### Final lecture grade
 
-To pass Lecture, you must first pass Laboratory, complete the mandatory presentation and semester project, and satisfy the requirements of the announced tests and examination, subject to applicable approved arrangements. A presentation graded 3.0 is sufficient for eligibility for a final lecture grade of 3.0 or 3.5. **For a final lecture grade of 4.0 or higher, you must earn at least 4.0 for the presentation assignment, complete the advanced semester project with public deployment and successfully complete the individual practical assessment.** An oral assessment may also be required.
+To pass Lecture, you must first pass Laboratory, complete the mandatory presentation and semester project, and satisfy the requirements of the announced tests and examination, subject to applicable approved arrangements. A presentation graded 3.0 is sufficient for eligibility for a final lecture grade of 3.0 or 3.5. **For a final lecture grade of 4.0 or higher, you must earn at least 4.0 for the presentation assignment, complete the advanced semester project with public deployment, complete the Cross-Application REST API Integration assignment and successfully complete the individual practical assessment.** An oral assessment may also be required.
 
 The grade for the presentation is not the final lecture grade. Even a presentation graded 5.0 does not guarantee a final grade of 5.0. Assessment dates and detailed test instructions will be communicated separately.
 
