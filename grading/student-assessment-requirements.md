@@ -112,6 +112,8 @@ The grade for the presentation is not the final lecture grade. Even a presentati
 
 ## 4. Shared semester project – assessed within Laboratory and Lecture
 
+**Semester project submission deadline: Saturday, 2 January 2027, 23:59 (Warsaw time).**
+
 **Complete a semester project in a team of two**, unless a different arrangement is approved. The project is a graded assignment contributing to both final grades. The laboratory assessment focuses on practical implementation and independent code changes; the lecture assessment focuses on understanding the architecture, technologies and design decisions. Where an individual defence is required, the same defence may provide evidence for both grades.
 
 ### Basic version (grade 3.0)
@@ -176,7 +178,7 @@ The same application can support an assigned AI presentation topic if it meets t
 
 If your semester project also meets your assigned presentation topic, you may demonstrate the same application in the presentation rather than build another full application. Keep the presentation repository and its documentation separate; link to the exact demonstrated code version and include reproducible examples as required.
 
-Submit the shared project link once through the designated Platon submission area. Its assessment contributes to both final grades; neither grade is determined by the project alone.
+Submit the semester project GitHub repository URL through the designated Platon submission area by 2 January 2027, 23:59 (Warsaw time). Include the public application URL in the submission if the application is publicly deployed. The public application URL is mandatory in README.md for grades above 3.5. Its assessment contributes to both final grades; neither grade is determined by the project alone.
 
 ## 5. Submissions, deadlines and assessment organisation
 
