@@ -212,6 +212,8 @@ The presentation grade is not the final lecture grade. Passing Laboratory is req
 
 ## 6. Submission checklist
 
+**Presentation submission deadline: Wednesday, 9 December 2026, 23:59 (Warsaw time).** Submit both the GitHub repository URL and the YouTube recording URL in the designated Platon assignment. The repository README must link to the recording, PowerPoint slides and all required materials.
+
 ### All presentations
 
 - [ ] Correct assigned topic and identifiable individual contributions
@@ -221,7 +223,7 @@ The presentation grade is not the final lecture grade. Passing Laboratory is req
 - [ ] YouTube recording accessible to the lecturer (unlisted is fine)
 - [ ] Minimum duration met: 40 or 120 minutes
 - [ ] References and licences checked
-- [ ] Repository link submitted in Platon
+- [ ] Repository URL and YouTube recording URL submitted in Platon
 
 ### Advanced presentations
 

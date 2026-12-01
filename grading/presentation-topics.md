@@ -12,7 +12,9 @@ The purpose of this assignment is to independently explore an unfamiliar technic
 
 See the [Presentation Repository Guide](presentation-repository-guide.md) for the required repository structure, README template, example architecture diagrams and submission checklist.
 
-Each presentation must have its own GitHub repository. Submit the repository link in Platon. The repository must contain:
+Each presentation must have its own GitHub repository.
+
+**Presentation submission deadline: Wednesday, 9 December 2026, 23:59 (Warsaw time).** Submit both the GitHub repository URL and the YouTube recording URL in the designated Platon assignment. The repository README must link to the recording, PowerPoint slides and all required materials. The repository must contain:
 
 - `README.md`: presentation title/topic ID, authors and contributions, learning objectives, outline, link to the YouTube recording (unlisted is acceptable), links to all presentation materials, references and any demo projects.
 - `presentation.pptx`: editable PowerPoint presentation with complete speaker notes for every narrated slide, matching the video. Optional: `presentation.pdf` as a convenient viewing copy; it does not replace the PPTX or notes.

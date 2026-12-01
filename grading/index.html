@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vistula – Team Project IT assessment</title>
+<style>
+:root{color-scheme:light dark;--accent:#2563eb}*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif;background:Canvas;color:CanvasText}header{border-bottom:1px solid #8885;padding:1.2rem max(1rem,calc((100vw - 980px)/2));background:Canvas}header strong{display:block;font-size:1.2rem}header a{color:inherit}main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem}nav{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}nav a{padding:.5rem .85rem;border:1px solid #8886;border-radius:6px;color:inherit;text-decoration:none}nav a[aria-current=page]{background:#1d4ed8;color:#fff;border-color:#1d4ed8}h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:.2rem 0 1.5rem}h2{font-size:1.45rem;border-bottom:1px solid #8885;padding-bottom:.35rem;margin-top:2rem}h3{font-size:1.15rem;margin-top:1.6rem}a{color:#2563eb}table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}th,td{border:1px solid #8886;padding:.65rem;text-align:left;vertical-align:top}th{background:#8882}code,pre{font-family:ui-monospace,monospace;background:#8882;border-radius:4px}code{padding:.1em .3em}pre{padding:1rem;overflow:auto}pre code{padding:0;background:transparent}blockquote{border-left:3px solid #888;padding-left:1rem}#content{overflow-wrap:anywhere;overflow-x:auto}.error{border:1px solid #b45309;padding:1rem;border-radius:6px}@media(prefers-color-scheme:dark){a{color:#93c5fd}}@media print{header,nav{display:none}main{max-width:none;padding:0}}
+</style></head>
+<body><header><strong>Vistula · Team Project – IT</strong><a href="../index.html">Course platform</a></header><main><nav aria-label="Assessment documents" id="nav"></nav><article id="content" aria-live="polite">Loading…</article><noscript>Read the <a href="https://github.com/jakubsitekai/vistula-claude-glm/tree/main/grading">public documents on GitHub</a>.</noscript></main>
+<script>
+"use strict";
+const DOCS = Object.freeze({"student-assessment-requirements":"Assessment Requirements","presentation-topics":"Presentation Topics","presentation-repository-guide":"Presentation Repository Guide"});
+function escapeHtml(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+// A tiny, safe Markdown renderer. Recognizes the constructs actually used by
+// the course materials: headings, bold/italic/inline-code, links, fenced and
+// indented code blocks, blockquotes, ordered/unordered lists (one nesting
+// level), tables, horizontal rules and paragraphs. Text nodes are always
+// escaped — nothing from the .md file is ever interpreted as raw HTML.
+function renderMarkdown(src) {
+  const lines = src.replace(/\r\n?/g, "\n").split("\n");
+  const out = [];
+  let i = 0;
+  let para = [];
+
+  const flushPara = () => {
+    if (para.length) { out.push(`<p>${inline(para.join(" "))}</p>`); para = []; }
+  };
+  const inline = (text) => escapeHtml(text)
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, href) =>
+      /^https?:\/\//i.test(href)
+        ? `<a href="${href}" target="_blank" rel="noopener">${label}</a>`
+        : Object.prototype.hasOwnProperty.call(DOCS,href.replace(/\.md$/,"")) && /^(student-assessment-requirements|presentation-topics|presentation-repository-guide)\.md$/.test(href)
+          ? `<a href="?doc=${href.replace(/\.md$/,"")}">${label}</a>` : label);
+
+  while (i < lines.length) {
+    const line = lines[i];
+
+    if (line.startsWith("```")) {                       // fenced code block
+      flushPara();
+      const buf = [];
+      i++;
+      while (i < lines.length && !lines[i].startsWith("```")) { buf.push(lines[i]); i++; }
+      i++; // closing fence
+      out.push(`<pre><code>${escapeHtml(buf.join("\n"))}</code></pre>`);
+      continue;
+    }
+    if (/^\s{4,}\S/.test(line) && !para.length) {       // indented code block
+      const buf = [];
+      while (i < lines.length && /^\s{4,}/.test(lines[i])) { buf.push(lines[i].replace(/^\s{4}/, "")); i++; }
+      out.push(`<pre><code>${escapeHtml(buf.join("\n"))}</code></pre>`);
+      continue;
+    }
+    const h = line.match(/^(#{1,4})\s+(.*)$/);
+    if (h) {
+      flushPara();
+      out.push(`<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`);
+      i++;
+      continue;
+    }
+    if (/^\s*(---+|\*\*\*+)\s*$/.test(line)) {
+      flushPara();
+      out.push("<hr />");
+      i++;
+      continue;
+    }
+    if (line.startsWith(">")) {                         // blockquote
+      flushPara();
+      const buf = [];
+      while (i < lines.length && lines[i].startsWith(">")) { buf.push(lines[i].replace(/^>\s?/, "")); i++; }
+      out.push(`<blockquote><p>${inline(buf.join(" "))}</p></blockquote>`);
+      continue;
+    }
+    if (/^\s*\|.*\|\s*$/.test(line) && /^\s*\|[\s:|-]+\|\s*$/.test(lines[i + 1] || "")) {
+      // pipe table
+      flushPara();
+      const cells = (l) => l.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+      const head = cells(lines[i]);
+      i += 2;
+      const body = [];
+      while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i])) { body.push(cells(lines[i])); i++; }
+      out.push(`<table class="data"><thead><tr>${head.map((c) => `<th>${inline(c)}</th>`).join("")}</tr></thead>
+        <tbody>${body.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`);
+      continue;
+    }
+    if (/^\s*[-*]\s+/.test(line)) {                     // unordered list
+      flushPara();
+      const items = [];
+      while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) {
+        items.push(lines[i].replace(/^\s*[-*]\s+/, ""));
+        i++;
+        // continuation lines
+        while (i < lines.length && /^\s{2,}\S/.test(lines[i]) && !/^\s{4,}\S/.test(lines[i])) {
+          items[items.length - 1] += " " + lines[i].trim(); i++;
+        }
+      }
+      out.push(`<ul>${items.map((t) => `<li>${inline(t)}</li>`).join("")}</ul>`);
+      continue;
+    }
+    if (/^\s*\d+[.)]\s+/.test(line)) {                  // ordered list
+      flushPara();
+      const items = [];
+      while (i < lines.length && /^\s*\d+[.)]\s+/.test(lines[i])) {
+        items.push(lines[i].replace(/^\s*\d+[.)]\s+/, ""));
+        i++;
+        while (i < lines.length && /^\s{2,}\S/.test(lines[i]) && !/^\s{4,}\S/.test(lines[i])) {
+          items[items.length - 1] += " " + lines[i].trim(); i++;
+        }
+      }
+      out.push(`<ol>${items.map((t) => `<li>${inline(t)}</li>`).join("")}</ol>`);
+      continue;
+    }
+    if (!line.trim()) { flushPara(); i++; continue; }
+
+    para.push(line.trim());
+    i++;
+  }
+  flushPara();
+  return out.join("\n");
+}
+
+const requested=new URLSearchParams(location.search).get("doc");
+const doc=Object.prototype.hasOwnProperty.call(DOCS,requested)?requested:"student-assessment-requirements";
+document.title="Vistula – "+DOCS[doc];
+for(const [slug,label] of Object.entries(DOCS)){const a=document.createElement("a");a.href="?doc="+slug;a.textContent=label;if(slug===doc)a.setAttribute("aria-current","page");document.getElementById("nav").append(a);}
+(async()=>{const box=document.getElementById("content");try{const response=await fetch(doc+".md",{cache:"no-cache"});if(!response.ok)throw Error("HTTP "+response.status);box.innerHTML=renderMarkdown(await response.text());}catch(e){box.textContent="The document could not be loaded. ";const a=document.createElement("a");a.href="https://github.com/jakubsitekai/vistula-claude-glm/blob/main/grading/"+doc+".md";a.textContent="Read it on GitHub";box.append(a);}})();
+</script></body></html>
