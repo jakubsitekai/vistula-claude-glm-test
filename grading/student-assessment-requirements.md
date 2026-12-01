@@ -19,23 +19,38 @@ Previously announced alternative arrangements and attendance exceptions remain v
 ### Minimum requirements for grade 3.0
 
 - Meet the laboratory attendance requirement (at least 80% of required sessions, subject to approved arrangements and previously announced alternatives).
-- Complete and submit the following basic assignments in accordance with their instructions on Platon:
-  1. **First Java CRUD**
-  2. **Practical Assignment 1 – Task Manager & Team Collaboration**
+- Satisfy both assignment requirements through the original assignments or their corresponding advanced versions, as explained under the final submission deadline below.
 - Complete the basic version of the shared semester project described in Section 4, subject to previously announced alternative arrangements.
 - Complete the required laboratory activities and attend any announced compulsory assessments.
 - Submit working solutions through Platon, not by email. Follow the required repository structure, GitHub collaboration and submission instructions.
 
 Where a previous announcement stated that completing a task or attempting a test counts as attendance, that announcement remains valid. The scores of the practice tests conducted so far will not affect the final grade. New assessed tests may be conducted under supervision, and attendance at required laboratory sessions may be checked. Failure to meet the attendance requirement may result in failing the laboratory component.
 
+### Final submission deadline for outstanding laboratory assignments – 6 December 2026
+
+**Sunday, 6 December 2026, is the final opportunity to complete outstanding laboratory assignments, in accordance with the deadlines published in Platon.**
+
+| Original assignment | Corresponding assignment due by 6 December 2026 |
+|---|---|
+| First Java CRUD | First Java CRUD – REST API Extension |
+| Practical Assignment 1 – Task Manager & Team Collaboration | Practical Assignment – Advanced Task Manager & Team Collaboration |
+
+If you submitted an original assignment on time, its advanced version is not mandatory for grade 3.0. If you did not submit an original assignment by its original deadline, you must submit its corresponding advanced assignment by the deadline in Platon on 6 December 2026. A valid submission of the advanced assignment satisfies the corresponding basic assignment requirement; you do not need to submit the missed original assignment separately.
+
+If you missed both original assignments, both advanced assignments are mandatory, even if you are aiming only for grade 3.0.
+
+**Failure to satisfy both assignment requirements by the final deadline means failing Laboratory. In particular, if you have submitted none of these four assignments by the deadline, you will fail Laboratory. Consequently, you cannot pass Lecture either.** Previously approved individual arrangements remain applicable. Meeting this deadline is necessary for passing Laboratory but does not replace the other passing requirements.
+
+No additional general submission deadline will be opened for these assignments.
+
 ### Requirements for a grade above 3.0
 
-In addition to the basic requirements, complete both advanced assignments:
+For grades above 3.0, complete both advanced assignments by the published Platon deadlines, in addition to the other passing requirements:
 
 1. **First Java CRUD – REST API Extension**
 2. **Practical Assignment – Advanced Task Manager & Team Collaboration**
 
-These additional assignments are not required for students aiming only for 3.0. Use separate repositories as described in the assignment instructions. For grades above 3.5, also complete the advanced version of the semester project, meet the public deployment requirement and pass its individual practical defence (Section 4).
+For students aiming only for 3.0, an advanced assignment is mandatory only if its corresponding original assignment was not submitted on time. Use separate repositories as described in the assignment instructions. For grades above 3.5, also complete the advanced version of the semester project, meet the public deployment requirement and pass its individual practical defence (Section 4).
 
 For grades above 3.5, an individual practical assessment is mandatory. An oral assessment may also be required. You may be asked to locate and explain code, demonstrate Git operations, modify REST endpoints or database queries, add a small feature, diagnose a problem or fix a bug. These tasks must be completed independently without AI.
 
