@@ -76,7 +76,7 @@ Duration is a mandatory minimum, not an automatic grade. The recording may use y
 
 See the [Presentation Repository Guide](presentation-repository-guide.md) for the required repository structure, README template, example diagrams and submission checklist.
 
-**Presentation submission deadline: Wednesday, 9 December 2026, 23:59 (Warsaw time).** Submit both the GitHub repository URL and the YouTube recording URL in the designated Platon assignment. The repository README must link to the recording, PowerPoint slides and all required materials. The repository and recording must be accessible to the lecturer. Do not include secrets or real personal data. All demonstrated applications must actually run; AI-generated mockups are not evidence of working software. No paid developer account or paid service is compulsory.
+**Presentation submission deadline: Wednesday, 9 December 2026, 23:59 (Warsaw time).** Submit all three links in the designated Platon assignment: the GitHub repository URL, the YouTube recording URL, and the direct URL to the editable PowerPoint presentation (.pptx), for example the link to the file in your GitHub repository. The repository README must also include all three links, together with the detailed documentation and links to all required materials. Make sure that all links are accessible to the lecturer. The repository and recording must be accessible to the lecturer. Do not include secrets or real personal data. All demonstrated applications must actually run; AI-generated mockups are not evidence of working software. No paid developer account or paid service is compulsory.
 
 ### Presentation assignment grading
 

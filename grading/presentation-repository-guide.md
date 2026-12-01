@@ -117,7 +117,7 @@ flowchart TD
     D --> G[Upload recording to YouTube]
     F --> G
     G --> H[Complete README and GitHub repository]
-    H --> I[Submit repository link in Platon]
+    H --> I[Submit GitHub, YouTube and PowerPoint URLs in Platon]
 ```
 
 The recording may use human or AI narration. The notes must match the recording. AI-generated code is allowed but must actually run and be understandable by the team.
@@ -212,7 +212,7 @@ The presentation grade is not the final lecture grade. Passing Laboratory is req
 
 ## 6. Submission checklist
 
-**Presentation submission deadline: Wednesday, 9 December 2026, 23:59 (Warsaw time).** Submit both the GitHub repository URL and the YouTube recording URL in the designated Platon assignment. The repository README must link to the recording, PowerPoint slides and all required materials.
+**Presentation submission deadline: Wednesday, 9 December 2026, 23:59 (Warsaw time).** Submit all three links in the designated Platon assignment: the GitHub repository URL, the YouTube recording URL, and the direct URL to the editable PowerPoint presentation (.pptx), for example the link to the file in your GitHub repository. The repository README must also include all three links, together with the detailed documentation and links to all required materials. Make sure that all links are accessible to the lecturer.
 
 ### All presentations
 
@@ -223,7 +223,8 @@ The presentation grade is not the final lecture grade. Passing Laboratory is req
 - [ ] YouTube recording accessible to the lecturer (unlisted is fine)
 - [ ] Minimum duration met: 40 or 120 minutes
 - [ ] References and licences checked
-- [ ] Repository URL and YouTube recording URL submitted in Platon
+- [ ] GitHub repository URL, YouTube recording URL and PowerPoint presentation URL submitted in Platon
+- [ ] All three links included in README.md
 
 ### Advanced presentations
 
