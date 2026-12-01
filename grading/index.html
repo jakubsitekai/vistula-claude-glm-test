@@ -6,7 +6,7 @@
 <body><header><strong>Vistula · Team Project – IT</strong><a href="../index.html">Course platform</a></header><main><nav aria-label="Assessment documents" id="nav"></nav><article id="content" aria-live="polite">Loading…</article><noscript>Read the <a href="https://github.com/jakubsitekai/vistula-claude-glm/tree/main/grading">public documents on GitHub</a>.</noscript></main>
 <script>
 "use strict";
-const DOCS = Object.freeze({"student-assessment-requirements":"Assessment Requirements","presentation-topics":"Presentation Topics","presentation-repository-guide":"Presentation Repository Guide"});
+const DOCS = Object.freeze({"student-assessment-requirements":"Assessment Requirements","presentation-topics":"Presentation Topics","presentation-repository-guide":"Presentation Repository Guide","presentation-topic-allocation":"Presentation Topic Allocation"});
 function escapeHtml(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -33,7 +33,7 @@ function renderMarkdown(src) {
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, href) =>
       /^https?:\/\//i.test(href)
         ? `<a href="${href}" target="_blank" rel="noopener">${label}</a>`
-        : Object.prototype.hasOwnProperty.call(DOCS,href.replace(/\.md$/,"")) && /^(student-assessment-requirements|presentation-topics|presentation-repository-guide)\.md$/.test(href)
+        : Object.prototype.hasOwnProperty.call(DOCS,href.replace(/\.md$/,"")) && /^(student-assessment-requirements|presentation-topics|presentation-repository-guide|presentation-topic-allocation)\.md$/.test(href)
           ? `<a href="?doc=${href.replace(/\.md$/,"")}">${label}</a>` : label);
 
   while (i < lines.length) {

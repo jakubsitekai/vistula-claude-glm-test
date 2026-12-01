@@ -2,7 +2,11 @@
 
 **Course: Team Project – IT**
 
-Each team prepares one presentation in its own GitHub repository. The examples below show how to organise the submission so that the lecturer can inspect the materials, reproduce the demonstration and assess the work. The exact technical requirements depend on your assigned topic.
+Each team prepares one shared presentation; each student publishes a complete copy of the shared repository on their own course GitHub account.
+
+**Individual submission is mandatory for every student.** A team prepares one shared PowerPoint presentation and one video recording. The student IDs of all team members must be clearly visible on the title slide, in the video (for example on the opening slide) and in each repository's README.md. Each student must publish a complete copy of the team presentation repository under their own course GitHub account. Team members may fork or clone and push the shared repository, retaining its contribution history. Every student must submit their own repository URL, the shared YouTube recording URL and the PowerPoint (.pptx) URL individually in Platon. All three links must also be included in their own README.md. A local clone alone or a link only to a teammate's repository is not sufficient. The two copies may contain the same team materials; there is no requirement to create separate presentations or videos.
+
+ The examples below show how to organise the submission so that the lecturer can inspect the materials, reproduce the demonstration and assess the work. The exact technical requirements depend on your assigned topic.
 
 ## 1. Required repository structure
 
@@ -70,6 +74,8 @@ Copy and adapt this template. Replace placeholders with real information; do not
 # Presentation title
 
 ## Authors and contributions
+
+List all team members' student IDs and GitHub usernames, and describe each individual's contribution.
 - Student A: contribution and relevant Git history
 - Student B: contribution and relevant Git history
 
@@ -117,7 +123,7 @@ flowchart TD
     D --> G[Upload recording to YouTube]
     F --> G
     G --> H[Complete README and GitHub repository]
-    H --> I[Submit GitHub, YouTube and PowerPoint URLs in Platon]
+    H --> I[Each student submits own GitHub URL and shared video and PPTX links in Platon]
 ```
 
 The recording may use human or AI narration. The notes must match the recording. AI-generated code is allowed but must actually run and be understandable by the team.
@@ -224,7 +230,9 @@ The presentation grade is not the final lecture grade. Passing Laboratory is req
 - [ ] Minimum duration met: 40 or 120 minutes
 - [ ] References and licences checked
 - [ ] GitHub repository URL, YouTube recording URL and PowerPoint presentation URL submitted in Platon
-- [ ] All three links included in README.md
+- [ ] All three links included in each student's README.md
+- [ ] All team members' student IDs visible on the title slide, in the video and in README.md
+- [ ] Every student has published their own complete repository copy and submitted individually in Platon
 
 ### Advanced presentations
 

@@ -74,7 +74,9 @@ Lecture attendance is not mandatory under the previously announced rules. Attend
 
 The educational objective is to independently explore a technical subject, learn from reliable sources, understand a technology and communicate that knowledge clearly. Engineers must be able to learn unfamiliar technologies, verify technical claims and present practical solutions.
 
-Work in pairs unless another arrangement is approved. Each team prepares one presentation on its assigned topic. Topic descriptions will be provided separately in **Presentation Topics**, and the topic allocation list will be announced separately.
+Work in pairs unless another arrangement is approved. Each team prepares one coherent presentation.
+
+The [Presentation Topic Allocation](presentation-topic-allocation.md) contains individual topic suggestions, not assigned teams. Within your existing team, select either member's proposed topic or combine both into one coherent presentation. You may exchange topics by mutual agreement with another student in your lecture group. More challenging topics are particularly encouraged for higher grades; the difficulty ranking is indicative, not a grade cap or guarantee.
 
 **Basic track – assignment grade 3.0:** prepare at least 40 minutes of recorded presentation per team. A clear, technically correct theoretical presentation with diagrams and examples is sufficient. A working application is not required.
 
@@ -82,7 +84,7 @@ Work in pairs unless another arrangement is approved. Each team prepares one pre
 
 Duration is a mandatory minimum, not an automatic grade. The recording may use your own voice or AI-generated narration.
 
-**Each presentation must have its own GitHub repository containing:**
+**Each student's GitHub repository must contain the shared team materials:**
 
 - README.md with topic, authors, individual contributions, learning objectives, outline, links to the YouTube recording (unlisted is acceptable), presentation files and sources.
 - An editable PowerPoint presentation (.pptx) with complete speaker notes consistent with the recording. A PDF copy is optional.
@@ -91,7 +93,11 @@ Duration is a mandatory minimum, not an automatic grade. The recording may use y
 
 See the [Presentation Repository Guide](presentation-repository-guide.md) for the required repository structure, README template, example diagrams and submission checklist.
 
-**Presentation submission deadline: Wednesday, 9 December 2026, 23:59 (Warsaw time).** Submit all three links in the designated Platon assignment: the GitHub repository URL, the YouTube recording URL, and the direct URL to the editable PowerPoint presentation (.pptx), for example the link to the file in your GitHub repository. The repository README must also include all three links, together with the detailed documentation and links to all required materials. Make sure that all links are accessible to the lecturer. The repository and recording must be accessible to the lecturer. Do not include secrets or real personal data. All demonstrated applications must actually run; AI-generated mockups are not evidence of working software. No paid developer account or paid service is compulsory.
+**Presentation submission deadline: Wednesday, 9 December 2026, 23:59 (Warsaw time).** Submit all three links in the designated Platon assignment: the GitHub repository URL, the YouTube recording URL, and the direct URL to the editable PowerPoint presentation (.pptx), for example the link to the file in your GitHub repository. The repository README must also include all three links, together with the detailed documentation and links to all required materials. Make sure that all links are accessible to the lecturer. The repository and recording must be accessible to the lecturer.
+
+**Individual submission is mandatory for every student.** A team prepares one shared PowerPoint presentation and one video recording. The student IDs of all team members must be clearly visible on the title slide, in the video (for example on the opening slide) and in each repository's README.md. Each student must publish a complete copy of the team presentation repository under their own course GitHub account. Team members may fork or clone and push the shared repository, retaining its contribution history. Every student must submit their own repository URL, the shared YouTube recording URL and the PowerPoint (.pptx) URL individually in Platon. All three links must also be included in their own README.md. A local clone alone or a link only to a teammate's repository is not sufficient. The two copies may contain the same team materials; there is no requirement to create separate presentations or videos.
+
+ Do not include secrets or personal data beyond the required student identifiers. All demonstrated applications must actually run; AI-generated mockups are not evidence of working software. No paid developer account or paid service is compulsory.
 
 ### Presentation assignment grading
 
@@ -186,7 +192,7 @@ Submit the semester project GitHub repository URL through the designated Platon 
 - Follow the individual assignment instructions and published deadlines. Keep original assignment repositories separate from extensions and the project.
 - Use the dedicated GitHub account for the course and make repositories accessible for assessment.
 - Team collaboration is allowed where specified; individual grades may differ according to demonstrated knowledge and contribution.
-- Assessment dates, detailed test instructions, the topic allocation list  will be announced separately.
+- Assessment dates, detailed test instructions, will be announced separately.
 - If you have a previously approved individual arrangement or an explicitly announced alternative assessment route, its conditions remain applicable.
 
 The objective is not simply to submit working software or AI-generated materials. It is to demonstrate that you can learn, understand, explain and, where required, independently develop software.

@@ -12,7 +12,9 @@ The purpose of this assignment is to independently explore an unfamiliar technic
 
 See the [Presentation Repository Guide](presentation-repository-guide.md) for the required repository structure, README template, example architecture diagrams and submission checklist.
 
-Each presentation must have its own GitHub repository.
+Each student must have a copy of the shared presentation repository on their own course GitHub account.
+
+**Individual submission is mandatory for every student.** A team prepares one shared PowerPoint presentation and one video recording. The student IDs of all team members must be clearly visible on the title slide, in the video (for example on the opening slide) and in each repository's README.md. Each student must publish a complete copy of the team presentation repository under their own course GitHub account. Team members may fork or clone and push the shared repository, retaining its contribution history. Every student must submit their own repository URL, the shared YouTube recording URL and the PowerPoint (.pptx) URL individually in Platon. All three links must also be included in their own README.md. A local clone alone or a link only to a teammate's repository is not sufficient. The two copies may contain the same team materials; there is no requirement to create separate presentations or videos.
 
 **Presentation submission deadline: Wednesday, 9 December 2026, 23:59 (Warsaw time).** Submit all three links in the designated Platon assignment: the GitHub repository URL, the YouTube recording URL, and the direct URL to the editable PowerPoint presentation (.pptx), for example the link to the file in your GitHub repository. The repository README must also include all three links, together with the detailed documentation and links to all required materials. Make sure that all links are accessible to the lecturer. The repository must contain:
 
@@ -231,8 +233,8 @@ You may reuse your semester project when it matches the assigned subject. No pai
 
 ## 7. Topic allocation and team work
 
-The lecturer will assign topics to students or teams. A separate allocation list will be provided. Do not assume that every team must cover every topic. The same assigned subject can be addressed at basic or advanced depth; confirm the appropriate specification with the lecturer if necessary.
+The [Presentation Topic Allocation](presentation-topic-allocation.md) contains individual topic suggestions, not assigned teams. Within your existing team, select either member's proposed topic or combine both into one coherent presentation. You may exchange topics by mutual agreement with another student in your lecture group. More challenging topics are particularly encouraged for higher grades; the difficulty ranking is indicative, not a grade cap or guarantee. The same subject can be addressed at basic or advanced depth; confirm unclear scope with the lecturer.
 
-Work in pairs unless a different arrangement is approved. Prepare one coherent presentation per team, with clearly identified contributions. You may cover complementary technologies in the same presentation (e.g. two frontends using a common API, or two persistence implementations). If assigned subjects overlap or conflict after forming a team, ask the lecturer to confirm the final topic. Do not create multiple full presentations unless explicitly instructed.
+Work in pairs unless a different arrangement is approved. Prepare one coherent presentation per team, with clearly identified contributions. You may cover complementary technologies in the same presentation (e.g. two frontends using a common API, or two persistence implementations). If the subjects do not combine coherently, select one shared topic. Do not create multiple full presentations unless explicitly instructed.
 
 Choose the topic-specific examples, explain the whole architecture at an overview level, and focus on the assigned technology. Keep the demonstrations reproducible. A topic assignment is not a requirement to purchase any software or developer account.
